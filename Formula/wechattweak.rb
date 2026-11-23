@@ -1,8 +1,8 @@
 class Wechattweak < Formula
   desc "Patch macOS WeChat to keep recalled messages (WeChat 4.x supported)"
   homepage "https://github.com/zengtianli/WeChatTweak"
-  url "https://github.com/zengtianli/WeChatTweak/releases/download/2.3.2/wechattweak-2.3.2-macos-universal.tar.gz"
-  sha256 "b4b7bd51876274b82fa5ffa7be91ae35ad7b34a643077a91e5d42f096378cda8"
+  url "https://github.com/zengtianli/WeChatTweak/releases/download/2.4.0/wechattweak-2.4.0-macos-universal.tar.gz"
+  sha256 "2f0abc3fa5d91ad85d66a9899f83f8a5f2e6719fd23fbc5157618c0a04d5ad50"
   license "AGPL-3.0-only"
 
   # 装预编译的 universal 二进制，不从源码编。
