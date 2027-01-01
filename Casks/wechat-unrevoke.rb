@@ -1,6 +1,6 @@
 cask "wechat-unrevoke" do
-  version "1.0.19"
-  sha256 "55998d6519ae3bff7aa343439a99ebfa3a88baab52ab9a6e7817eb9fb28f9e59"
+  version "1.0.20"
+  sha256 "1fd1b5cd6fc27f9411f8287d5e68561beef6e4a8e333926ba727240b847f4f24"
 
   url "https://github.com/zengtianli/WeChatUnrevoke/releases/download/v#{version}/WeChatUnrevoke-#{version}.zip",
       verified: "github.com/zengtianli/WeChatUnrevoke/"
